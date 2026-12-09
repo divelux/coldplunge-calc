@@ -1,0 +1,46 @@
+[build-system]
+requires = ["hatchling>=1.27"]
+build-backend = "hatchling.build"
+
+[project]
+name = "coldplunge-calc"
+version = "1.0.0"
+description = "Cold plunge math: pounds of ice to cool a tub, tub volume and fill line, chiller electricity cost by U.S. state. No dependencies."
+readme = "README.md"
+requires-python = ">=3.8"
+license = "MIT"
+license-files = ["LICENSE"]
+authors = [{ name = "DIVELUX Inc." }]
+keywords = ["cold-plunge", "ice-bath", "chiller", "calculator", "heat-of-fusion", "electricity-cost", "eia", "wellness"]
+classifiers = [
+  "Development Status :: 5 - Production/Stable",
+  "Environment :: Console",
+  "Intended Audience :: Developers",
+  "Intended Audience :: End Users/Desktop",
+  "Natural Language :: English",
+  "Operating System :: OS Independent",
+  "Programming Language :: Python :: 3",
+  "Programming Language :: Python :: 3 :: Only",
+  "Topic :: Software Development :: Libraries",
+  "Topic :: Utilities",
+  "Typing :: Typed",
+]
+dependencies = []
+
+[project.urls]
+Homepage = "https://diveluxwellness.com/tools/ice-bath-ice-calculator/"
+Source = "https://github.com/divelux/coldplunge-calc"
+Issues = "https://github.com/divelux/coldplunge-calc/issues"
+
+[project.scripts]
+coldplunge-calc = "coldplunge_calc.__main__:main"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/coldplunge_calc"]
+
+[tool.hatch.build.targets.sdist]
+include = ["src", "tests", "README.md", "LICENSE", "pyproject.toml"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]
