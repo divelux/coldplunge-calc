@@ -9,7 +9,7 @@ Small, dependency-free Python library and command-line tool for three questions 
 It is the open logic of the free [cold plunge calculators by DIVELUX Wellness](https://diveluxwellness.com/tools/ice-bath-ice-calculator/); a test compares it with the web versions on 9,000 random inputs.
 
 ```bash
-pip install coldplunge-calc          # or: conda install -c divelux coldplunge-calc
+conda install -c divelux coldplunge-calc   # or: pip install git+https://github.com/divelux/coldplunge-calc
 coldplunge-calc ice 100 65 50 --bag 10 --price 3
 coldplunge-calc --metric volume round --height 80 --depth 65 --diameter 80 --body 75
 coldplunge-calc chiller 600 8 --state Texas

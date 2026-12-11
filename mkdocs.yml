@@ -1,0 +1,14 @@
+site_name: coldplunge-calc
+site_description: How to calculate the ice, water and electricity a home cold plunge needs. Formulas, tables and a small Python library.
+site_author: DIVELUX Inc.
+repo_url: https://github.com/divelux/coldplunge-calc
+edit_uri: ""
+copyright: "© 2026 DIVELUX Inc., MIT license"
+theme:
+  name: readthedocs
+nav:
+  - Overview: index.md
+  - How much ice: ice.md
+  - Tub volume and fill line: tub.md
+  - Chiller running cost: chiller.md
+  - Python and command line: usage.md
